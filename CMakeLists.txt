@@ -59,6 +59,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/BallMove.action"
   "action/PoseGoal.action"
   "action/PositionAdjustment.action"
+  "action/IntBool.action"
 )
 # ---
 
