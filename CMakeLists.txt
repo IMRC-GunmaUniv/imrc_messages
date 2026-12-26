@@ -31,6 +31,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/RU.msg"
   "msg/Circle.msg"
   "msg/MotorControl.msg"
+  "msg/OdrvInputVel.msg"
+  "msg/OdrvStd.msg"
 
   "srv/ProgressInfo.srv"
   "srv/GoalPosition.srv"
@@ -43,6 +45,9 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/StringRequest.srv"
   "srv/FloatRequest.srv"
   "srv/BrockOperate.srv"
+  "srv/RequestedState.srv"
+  "srv/IntRequest.srv"
+  "srv/IdFloat.srv"
 
   "action/BoxCommand.action"
   "action/BallColor.action"
