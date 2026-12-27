@@ -34,6 +34,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/RawCanFrame.msg"
   "msg/OdrvInputVel.msg"
   "msg/OdrvStd.msg"
+  "msg/VescInputVel.msg"
 
   "srv/ProgressInfo.srv"
   "srv/GoalPosition.srv"
