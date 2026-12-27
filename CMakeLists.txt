@@ -31,6 +31,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/RU.msg"
   "msg/Circle.msg"
   "msg/MotorControl.msg"
+  "msg/RawCanFrame.msg"
 
   "srv/ProgressInfo.srv"
   "srv/GoalPosition.srv"
